@@ -1,0 +1,47 @@
+# 💰 KOSTBUDGET
+ 
+Aplikasi web pencatat keuangan untuk anak kost: kelola uang saku, pantau pengeluaran, dan jaga budget dari satu halaman.
+ 
+## ✨ Fitur
+ 
+- **Uang saku bulanan**, pencatatan **pemasukan dan pengeluaran**
+- **Budget** harian, mingguan, dan bulanan, dengan peringatan ⚠ saat terlampaui
+- **Riwayat** transaksi dan **laporan** dengan grafik
+- **Tabungan** dan **pengeluaran rutin**
+- **Mode gelap** 🌙/☀️: mengikuti pengaturan perangkat saat pertama dibuka, lalu menyimpan pilihanmu
+- **Ekspor Excel (.xlsx)** berisi 3 sheet: Ringkasan, Transaksi, dan Per kategori
+- **Ekspor CSV** sebagai cadangan
+- **Backup dan restore** data dalam format JSON
+ 
+## 🛠️ Teknologi
+ 
+HTML, CSS, JavaScript, dan [Chart.js](https://www.chartjs.org/), dalam satu file `index.html`.
+ 
+## 🚀 Cara Menjalankan
+ 
+1. Unduh atau clone repository ini.
+2. Buka `index.html` di browser.
+ 
+## 📖 Cara Pakai
+ 
+1. Isi uang saku bulanan dan atur budget.
+2. Catat setiap pemasukan dan pengeluaran.
+3. Cek ringkasan dan grafik di menu Laporan.
+4. Lakukan backup JSON secara berkala.
+ 
+## 💾 Penyimpanan Data
+ 
+Data tersimpan di `localStorage` browser, bukan di server. Data tidak tersinkron antarperangkat dan bisa hilang jika data browser dihapus. Gunakan backup JSON untuk menyimpan atau memindahkan data.
+ 
+## 🗺️ Rencana Pengembangan
+ 
+- [ ] Uji coba semua fitur di laptop dan HP
+- [ ] Perbaikan bug dan tampilan
+- [ ] Mengumpulkan masukan dari teman kost
+ 
+## 👥 Anggota Kelompok
+ 
+- Alfian Muhammad Fatih
+- Muhammad Fawwaz Al Ghozy
+- Daffa Mufti Haykal Subagja
+ 
